@@ -1,0 +1,5 @@
+link to dataset:
+https://archive.ics.uci.edu/dataset/555/apartment+for+rent+classified
+
+link to deployment:
+https://huggingface.co/spaces/Sam837/Milestone_2
